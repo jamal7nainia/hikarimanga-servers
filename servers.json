@@ -1045,7 +1045,7 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/vortexscans-release.json",
-      "versionSource": 5
+      "versionSource": 6
     },
     {
       "server": "tt",
@@ -1602,7 +1602,7 @@
     },
     {
       "server": "cx",
-      "type": "en",
+      "type": "en", 
       "support": [
         "manga"
       ],
