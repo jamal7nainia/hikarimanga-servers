@@ -43,7 +43,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangastarz-release.json",
-      "versionSource": 25
+      "versionSource": 25,
+      "baseDownloads": 4635
     },
     {
       "server": "ml",
@@ -77,7 +78,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangalek-release.json",
-      "versionSource": 5
+      "versionSource": 5,
+      "baseDownloads": 7880
     },
     {
       "server": "lm",
@@ -111,7 +113,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangalink-release.json",
-      "versionSource": 4
+      "versionSource": 4,
+      "baseDownloads": 8592
     },
     {
       "server": "lz",
@@ -145,7 +148,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangalionz-release.json",
-      "versionSource": 4
+      "versionSource": 4,
+      "baseDownloads": 8207
     },
     {
       "server": "sp",
@@ -179,7 +183,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangaspark-release.json",
-      "versionSource": 5
+      "versionSource": 5,
+      "baseDownloads": 6508
     },
     {
       "server": "mm",
@@ -209,7 +214,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/meshmanga-release.json",
-      "versionSource": 5
+      "versionSource": 5,
+      "baseDownloads": 3436
     },
     {
       "server": "ti",
@@ -243,7 +249,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangatime-release.json",
-      "versionSource": 2
+      "versionSource": 2,
+      "baseDownloads": 5483
     },
     {
       "server": "mb",
@@ -273,7 +280,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangabat-release.json",
-      "versionSource": 3
+      "versionSource": 3,
+      "baseDownloads": 5426
     },
     {
       "server": "m3",
@@ -307,7 +315,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/manga3asq-release.json",
-      "versionSource": 4
+      "versionSource": 4,
+      "baseDownloads": 7964
     },
     {
       "server": "az",
@@ -333,7 +342,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/azoramanga-release.json",
-      "versionSource": 5
+      "versionSource": 5,
+      "baseDownloads": 8691
     },
     {
       "server": "dm",
@@ -359,7 +369,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/despair-manga-release.json",
-      "versionSource": 8
+      "versionSource": 8,
+      "baseDownloads": 1675
     },
     {
       "server": "om",
@@ -385,7 +396,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/omna-release.json",
-      "versionSource": 4
+      "versionSource": 4,
+      "baseDownloads": 4445
     },
     {
       "server": "rm",
@@ -419,7 +431,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/rocksmanga-release.json",
-      "versionSource": 4
+      "versionSource": 4,
+      "baseDownloads": 7512
     },
     {
       "server": "mt",
@@ -449,7 +462,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangatek-release.json",
-      "versionSource": 12
+      "versionSource": 12,
+      "baseDownloads": 3626
     },
     {
       "server": "sd",
@@ -479,7 +493,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangasid-release.json",
-      "versionSource": 9
+      "versionSource": 9,
+      "baseDownloads": 3406
     },
     {
       "server": "md",
@@ -509,7 +524,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangadar-release.json",
-      "versionSource": 1
+      "versionSource": 1,
+      "baseDownloads": 44216
     },
     {
       "server": "km",
@@ -535,7 +551,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/kuramanga-release.json",
-      "versionSource": 3
+      "versionSource": 3,
+      "baseDownloads": 6893
     },
     {
       "server": "ma",
@@ -565,7 +582,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangack-release.json",
-      "versionSource": 1
+      "versionSource": 1,
+      "baseDownloads": 42540
     },
     {
       "server": "dx",
@@ -595,7 +613,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangadex-release.json",
-      "versionSource": 3
+      "versionSource": 3,
+      "baseDownloads": 7092
     },
     {
       "server": "mf",
@@ -625,7 +644,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangafox-release.json",
-      "versionSource": 3
+      "versionSource": 3,
+      "baseDownloads": 6129
     },
     {
       "server": "me",
@@ -655,7 +675,8 @@
       "isWebsiteProtected": false,
       "isActive": false,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangafree-release.json",
-      "versionSource": 2
+      "versionSource": 2,
+      "baseDownloads": 2304
     },
     {
       "server": "mg",
@@ -686,7 +707,8 @@
       "isPagesProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangagg-release.json",
-      "versionSource": 8
+      "versionSource": 8,
+      "baseDownloads": 5994
     },
     {
       "server": "mh",
@@ -716,7 +738,8 @@
       "isWebsiteProtected": false,
       "isActive": false,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangahere-release.json",
-      "versionSource": 2
+      "versionSource": 2,
+      "baseDownloads": 5
     },
     {
       "server": "hb",
@@ -742,7 +765,8 @@
       "isWebsiteProtected": true,
       "isActive": false,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangahub-release.json",
-      "versionSource": 2
+      "versionSource": 2,
+      "baseDownloads": 6
     },
     {
       "server": "mn",
@@ -772,7 +796,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/manganow-release.json",
-      "versionSource": 5
+      "versionSource": 5,
+      "baseDownloads": 5759
     },
     {
       "server": "ls",
@@ -802,7 +827,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/lavascans-release.json",
-      "versionSource": 2
+      "versionSource": 2,
+      "baseDownloads": 7410
     },
     {
       "server": "hj",
@@ -832,7 +858,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/hijala-release.json",
-      "versionSource": 3
+      "versionSource": 3,
+      "baseDownloads": 7470
     },
     {
       "server": "dl",
@@ -864,7 +891,8 @@
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/dilar-release.json",
       "versionSource": 19,
-      "isPagesProtected": true
+      "isPagesProtected": true,
+      "baseDownloads": 3271
     },
     {
       "server": "tx",
@@ -894,7 +922,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/teamx-release.json",
-      "versionSource": 5
+      "versionSource": 5,
+      "baseDownloads": 6269
     },
     {
       "server": "bm",
@@ -920,7 +949,8 @@
       "isWebsiteProtected": true,
       "isActive": false,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/brownmanga-release.json",
-      "versionSource": 2
+      "versionSource": 2,
+      "baseDownloads": 6
     },
     {
       "server": "kn",
@@ -950,7 +980,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/kenmanga-release.json",
-      "versionSource": 4
+      "versionSource": 4,
+      "baseDownloads": 7307
     },
     {
       "server": "hz",
@@ -989,7 +1020,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/hizomanga-release.json",
-      "versionSource": 6
+      "versionSource": 6,
+      "baseDownloads": 7141
     },
     {
       "server": "kw",
@@ -1019,7 +1051,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/kawaiimanga-release.json",
-      "versionSource": 3
+      "versionSource": 3,
+      "baseDownloads": 3505
     },
     {
       "server": "vs",
@@ -1045,7 +1078,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/vortexscans-release.json",
-      "versionSource": 6
+      "versionSource": 6,
+      "baseDownloads": 663
     },
     {
       "server": "tt",
@@ -1071,7 +1105,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/templetoons-release.json",
-      "versionSource": 13
+      "versionSource": 13,
+      "baseDownloads": 3179
     },
     {
       "server": "ez",
@@ -1105,7 +1140,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/ezmanga-release.json",
-      "versionSource": 5
+      "versionSource": 5,
+      "baseDownloads": 5658
     },
     {
       "server": "kc",
@@ -1131,7 +1167,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/kencomics-release.json",
-      "versionSource": 4
+      "versionSource": 4,
+      "baseDownloads": 5634
     },
     {
       "server": "qm",
@@ -1161,7 +1198,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/qimanga-release.json",
-      "versionSource": 2
+      "versionSource": 2,
+      "baseDownloads": 1757
     },
     {
       "server": "mr",
@@ -1199,7 +1237,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangaread-release.json",
-      "versionSource": 4
+      "versionSource": 4,
+      "baseDownloads": 5599
     },
     {
       "server": "vm",
@@ -1229,7 +1268,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/violetmanga-release.json",
-      "versionSource": 2
+      "versionSource": 2,
+      "baseDownloads": 5488
     },
     {
       "server": "kl",
@@ -1259,7 +1299,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangakakalove-release.json",
-      "versionSource": 3
+      "versionSource": 3,
+      "baseDownloads": 1899
     },
     {
       "server": "kt",
@@ -1289,7 +1330,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangakatana-release.json",
-      "versionSource": 3
+      "versionSource": 3,
+      "baseDownloads": 1828
     },
     {
       "server": "pc",
@@ -1324,7 +1366,8 @@
       "isWebsiteProtected": true,
       "isActive": false,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/procomic-release.json",
-      "versionSource": 5
+      "versionSource": 5,
+      "baseDownloads": 34
     },
     {
       "server": "ss",
@@ -1356,7 +1399,8 @@
       "isActive": false,
       "versionCode": 6,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/stellarsaber-release.json",
-      "versionSource": 5
+      "versionSource": 5,
+      "baseDownloads": 3801
     },
     {
       "server": "bl",
@@ -1386,7 +1430,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangaball-release.json",
-      "versionSource": 7
+      "versionSource": 7,
+      "baseDownloads": 9262
     },
     {
       "server": "fi",
@@ -1417,7 +1462,8 @@
       "isActive": true,
       "versionCode": 6,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangafire-release.json",
-      "versionSource": 2
+      "versionSource": 2,
+      "baseDownloads": 5081
     },
     {
       "server": "ts",
@@ -1448,7 +1494,8 @@
       "isActive": true,
       "versionCode": 6,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/thunderscans-release.json",
-      "versionSource": 7
+      "versionSource": 7,
+      "baseDownloads": 4559
     },
     {
       "server": "as",
@@ -1479,7 +1526,8 @@
       "isActive": true,
       "versionCode": 6,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/arenascans-release.json",
-      "versionSource": 7
+      "versionSource": 7,
+      "baseDownloads": 4602
     },
     {
       "server": "mu",
@@ -1510,7 +1558,8 @@
       "isActive": true,
       "versionCode": 6,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/manhuaus-release.json",
-      "versionSource": 7
+      "versionSource": 7,
+      "baseDownloads": 4545
     },
     {
       "server": "rt",
@@ -1537,7 +1586,8 @@
       "useRealPageWebView": true,
       "isActive": false,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/manhuarmtl-release.json",
-      "versionSource": 18
+      "versionSource": 18,
+      "baseDownloads": 569
     },
     {
       "server": "ks",
@@ -1564,7 +1614,8 @@
       "isActive": true,
       "versionCode": 6,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/kingofshojo-release.json",
-      "versionSource": 2
+      "versionSource": 2,
+      "baseDownloads": 4703
     },
     {
       "server": "at",
@@ -1598,11 +1649,12 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/athreascans-release.json",
-      "versionSource": 3
+      "versionSource": 3,
+      "baseDownloads": 1029
     },
     {
       "server": "cx",
-      "type": "en", 
+      "type": "en",
       "support": [
         "manga"
       ],
@@ -1628,7 +1680,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/comix-release.json",
-      "versionSource": 6
+      "versionSource": 6,
+      "baseDownloads": 1554
     },
     {
       "server": "rk",
@@ -1659,7 +1712,8 @@
       "isActive": true,
       "versionCode": 6,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/rokari-release.json",
-      "versionSource": 3
+      "versionSource": 3,
+      "baseDownloads": 2126
     },
     {
       "server": "ht",
@@ -1685,7 +1739,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/hivetoons-release.json",
-      "versionSource": 3
+      "versionSource": 3,
+      "baseDownloads": 1410
     },
     {
       "server": "ky",
@@ -1715,7 +1770,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/kaynscans-release.json",
-      "versionSource": 2
+      "versionSource": 2,
+      "baseDownloads": 1510
     },
     {
       "server": "wc",
@@ -1745,7 +1801,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/weebcentral-release.json",
-      "versionSource": 1
+      "versionSource": 1,
+      "baseDownloads": 2030
     },
     {
       "server": "ko",
@@ -1772,7 +1829,8 @@
       "isActive": false,
       "versionCode": 11,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/kolnovel-release.json",
-      "versionSource": 4
+      "versionSource": 4,
+      "baseDownloads": 3
     },
     {
       "server": "cn",
@@ -1811,7 +1869,8 @@
       "isActive": false,
       "versionCode": 11,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/cenele-release.json",
-      "versionSource": 3
+      "versionSource": 3,
+      "baseDownloads": 2
     },
     {
       "server": "gx",
@@ -1846,7 +1905,8 @@
       "isActive": false,
       "versionCode": 11,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/galaxynovels-release.json",
-      "versionSource": 1
+      "versionSource": 1,
+      "baseDownloads": 2
     },
     {
       "server": "sn",
@@ -1881,7 +1941,8 @@
       "isActive": false,
       "versionCode": 11,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/sunovels-release.json",
-      "versionSource": 2
+      "versionSource": 2,
+      "baseDownloads": 2
     },
     {
       "server": "rn",
@@ -1924,7 +1985,8 @@
       "isActive": false,
       "versionCode": 11,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/realmnovel-release.json",
-      "versionSource": 3
+      "versionSource": 3,
+      "baseDownloads": 10
     },
     {
       "server": "an",
@@ -1959,7 +2021,8 @@
       "isActive": false,
       "versionCode": 11,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/arno-release.json",
-      "versionSource": 2
+      "versionSource": 2,
+      "baseDownloads": 1
     },
     {
       "server": "se",
@@ -1998,7 +2061,8 @@
       "isActive": false,
       "versionCode": 11,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/seanovel-release.json",
-      "versionSource": 1
+      "versionSource": 1,
+      "baseDownloads": 0
     },
     {
       "server": "mk",
@@ -2021,7 +2085,8 @@
       "isActive": false,
       "versionCode": 11,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mknov-release.json",
-      "versionSource": 1
+      "versionSource": 1,
+      "baseDownloads": 0
     },
     {
       "server": "rc",
@@ -2048,7 +2113,8 @@
       "isActive": false,
       "versionCode": 11,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/rewayatclub-release.json",
-      "versionSource": 1
+      "versionSource": 1,
+      "baseDownloads": 0
     },
     {
       "server": "rw",
@@ -2074,7 +2140,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/rawkuma-release.json",
-      "versionSource": 1
+      "versionSource": 1,
+      "baseDownloads": 1909
     },
     {
       "server": "ki",
@@ -2100,7 +2167,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/komikstation-release.json",
-      "versionSource": 1
+      "versionSource": 1,
+      "baseDownloads": 1776
     },
     {
       "server": "lg",
@@ -2130,7 +2198,8 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/lagoonscans-release.json",
-      "versionSource": 4
+      "versionSource": 4,
+      "baseDownloads": 1436
     },
     {
       "server": "au",
@@ -2156,7 +2225,8 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/asurascans-release.json",
-      "versionSource": 4
+      "versionSource": 4,
+      "baseDownloads": 1576
     },
     {
       "server": "bt",
@@ -2187,7 +2257,8 @@
       "isPagesProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangabolt-release.json",
-      "versionSource": 1
+      "versionSource": 1,
+      "baseDownloads": 1039
     },
     {
       "server": "ds",
@@ -2222,7 +2293,8 @@
       "isPagesProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/demonicscans-release.json",
-      "versionSource": 1
+      "versionSource": 1,
+      "baseDownloads": 1062
     },
     {
       "server": "dt",
@@ -2253,7 +2325,8 @@
       "isPagesProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangadot-release.json",
-      "versionSource": 1
+      "versionSource": 1,
+      "baseDownloads": 1160
     }
   ]
 }
