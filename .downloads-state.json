@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "assets": {
+    "mangastarz-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 5485,
+      "lastAssetId": 776667060,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangalek-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 8524,
+      "lastAssetId": 689525196,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangalink-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 9106,
+      "lastAssetId": 563804802,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangalionz-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 8698,
+      "lastAssetId": 563805058,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangaspark-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 6998,
+      "lastAssetId": 689525942,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "meshmanga-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 4086,
+      "lastAssetId": 775429603,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangatime-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 5963,
+      "lastAssetId": 689632157,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangabat-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 5887,
+      "lastAssetId": 706959921,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "manga3asq-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 8406,
+      "lastAssetId": 610747781,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "azoramanga-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 9195,
+      "lastAssetId": 579734670,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "despair-manga-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 2221,
+      "lastAssetId": 797344298,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "omna-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 4894,
+      "lastAssetId": 742924045,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "rocksmanga-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 7905,
+      "lastAssetId": 621790318,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangatek-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 4188,
+      "lastAssetId": 768100339,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangasid-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 3911,
+      "lastAssetId": 768100773,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangadar-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 44839,
+      "lastAssetId": 621553133,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "kuramanga-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 7274,
+      "lastAssetId": 573534025,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangack-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 43096,
+      "lastAssetId": 572773157,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangadex-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 7462,
+      "lastAssetId": 613731135,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangafox-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 6441,
+      "lastAssetId": 573534213,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangafree-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 2304,
+      "lastAssetId": 572773702,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangagg-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 6293,
+      "lastAssetId": 598473042,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangahere-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 5,
+      "lastAssetId": 572774380,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangahub-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 6,
+      "lastAssetId": 572774780,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "manganow-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 6045,
+      "lastAssetId": 573640106,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "lavascans-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 7770,
+      "lastAssetId": 574588310,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "hijala-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 7835,
+      "lastAssetId": 596441353,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "dilar-release.json": {
+      "archivedOffset": 3484,
+      "lastRawApi": 1141,
+      "lastAssetId": 818647515,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "teamx-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 6729,
+      "lastAssetId": 664032800,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "brownmanga-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 6,
+      "lastAssetId": 579734793,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "kenmanga-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 7671,
+      "lastAssetId": 621552648,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "hizomanga-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 7497,
+      "lastAssetId": 619507159,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "kawaiimanga-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 4002,
+      "lastAssetId": 768938707,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "vortexscans-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 1630,
+      "lastAssetId": 809675699,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "templetoons-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 3532,
+      "lastAssetId": 748682545,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "ezmanga-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 5933,
+      "lastAssetId": 621642958,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "kencomics-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 5906,
+      "lastAssetId": 621594881,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "qimanga-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 2003,
+      "lastAssetId": 725059049,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangaread-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 5854,
+      "lastAssetId": 621595499,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "violetmanga-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 5734,
+      "lastAssetId": 621596101,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangakakalove-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 2378,
+      "lastAssetId": 797941522,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangakatana-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 2281,
+      "lastAssetId": 797941910,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "procomic-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 41,
+      "lastAssetId": 792078568,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "stellarsaber-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 3803,
+      "lastAssetId": 660231698,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangaball-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 9733,
+      "lastAssetId": 771899016,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangafire-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 5343,
+      "lastAssetId": 634394144,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "thunderscans-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 4805,
+      "lastAssetId": 639938579,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "arenascans-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 4853,
+      "lastAssetId": 639939632,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "manhuaus-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 4784,
+      "lastAssetId": 639939150,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "manhuarmtl-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 604,
+      "lastAssetId": 792997374,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "kingofshojo-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 4959,
+      "lastAssetId": 654541819,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "athreascans-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 1642,
+      "lastAssetId": 805719867,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "comix-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 1947,
+      "lastAssetId": 792080371,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "rokari-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 2466,
+      "lastAssetId": 780346992,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "hivetoons-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 1726,
+      "lastAssetId": 783010371,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "kaynscans-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 1806,
+      "lastAssetId": 780336429,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "weebcentral-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 2288,
+      "lastAssetId": 725453870,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "kolnovel-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 3,
+      "lastAssetId": 689746146,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "cenele-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 2,
+      "lastAssetId": 706766526,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "galaxynovels-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 2,
+      "lastAssetId": 706767209,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "sunovels-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 2,
+      "lastAssetId": 706768600,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "realmnovel-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 10,
+      "lastAssetId": 706768137,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "arno-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 1,
+      "lastAssetId": 713069419,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "rawkuma-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 2168,
+      "lastAssetId": 744650574,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "komikstation-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 2048,
+      "lastAssetId": 750545238,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "lagoonscans-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 1702,
+      "lastAssetId": 771003317,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "asurascans-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 1875,
+      "lastAssetId": 771002596,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangabolt-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 1348,
+      "lastAssetId": 793557156,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "demonicscans-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 1375,
+      "lastAssetId": 793555971,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    },
+    "mangadot-release.json": {
+      "archivedOffset": 0,
+      "lastRawApi": 1498,
+      "lastAssetId": 793557895,
+      "updatedAt": "2026-12-03T11:47:37.769Z"
+    }
+  }
+}
