@@ -919,10 +919,10 @@
         }
       ],
       "referer": "https://fareeqx.com/",
-      "isWebsiteProtected": false,
+      "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/teamx-release.json",
-      "versionSource": 5,
+      "versionSource": 7,
       "baseDownloads": 7428
     },
     {
