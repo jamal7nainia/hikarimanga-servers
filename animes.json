@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "data": [
+    {
+      "server": "wa",
+      "type": "ar",
+      "support": [
+        "anime"
+      ],
+      "tabs": [
+        {
+          "title": "أحدث الحلقات",
+          "query": "latest"
+        },
+        {
+          "title": "قائمة الأنمي",
+          "query": "all"
+        },
+        {
+          "title": "أفلام الأنمي",
+          "query": "movies"
+        },
+        {
+          "title": "الموسم الحالي",
+          "query": "seasonal"
+        }
+      ],
+      "referer": "https://witanime.site/",
+      "isWebsiteProtected": true,
+      "isActive": true,
+      "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/witanime-release.json",
+      "versionSource": 1,
+      "baseDownloads": 0
+    }
+  ]
+}
