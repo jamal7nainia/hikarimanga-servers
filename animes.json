@@ -1,7 +1,7 @@
 {
   "success": true,
   "extractor": {
-    "version": 1,
+    "version": 3,
     "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/extractor-release.json"
   },
   "data": [
