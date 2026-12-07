@@ -1,5 +1,9 @@
 {
   "success": true,
+  "extractor": {
+    "version": 1,
+    "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/extractor-release.json"
+  },
   "data": [
     {
       "server": "wa",
@@ -29,7 +33,7 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/witanime-release.json",
-      "versionSource": 2,
+      "versionSource": 3,
       "baseDownloads": 0
     }
   ]
