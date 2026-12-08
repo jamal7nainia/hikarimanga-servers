@@ -39,11 +39,11 @@
           "query": "alphabet"
         }
       ],
-      "referer": "https://starzmanga.net/",
+      "referer": "https://starzmanga.org/",
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangastarz-release.json",
-      "versionSource": 25,
+      "versionSource": 26,
       "baseDownloads": 6515
     },
     {
