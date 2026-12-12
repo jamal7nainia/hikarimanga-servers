@@ -866,8 +866,7 @@
       "server": "dl",
       "type": "ar",
       "support": [
-        "manga",
-        "novel"
+        "manga"
       ],
       "tabs": [
         {
@@ -988,8 +987,7 @@
       "server": "hz",
       "type": "ar",
       "support": [
-        "manga",
-        "novel"
+        "manga"
       ],
       "tabs": [
         {
@@ -1338,8 +1336,7 @@
       "server": "pc",
       "type": "ar",
       "support": [
-        "manga",
-        "novel"
+        "manga"
       ],
       "tabs": [
         {
@@ -1374,8 +1371,7 @@
       "server": "ss",
       "type": "ar",
       "support": [
-        "manga",
-        "novel"
+        "manga"
       ],
       "tabs": [
         {
@@ -2359,6 +2355,166 @@
       "isActive": false,
       "versionCode": 12,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/novelping-release.json",
+      "versionSource": 2,
+      "baseDownloads": 0
+    },
+    {
+      "server": "nf",
+      "type": "en",
+      "support": [
+        "novel"
+      ],
+      "tabs": [
+        {
+          "title": "الأكثر شعبية",
+          "query": "x-popular"
+        },
+        {
+          "title": "أحدث التحديثات",
+          "query": "x-latest"
+        },
+        {
+          "title": "الأعمال الرائجة",
+          "query": "x-hot"
+        },
+        {
+          "title": "الروايات المكتملة",
+          "query": "x-completed"
+        }
+      ],
+      "referer": "https://novelfull.net/",
+      "isWebsiteProtected": true,
+      "isActive": false,
+      "versionCode": 12,
+      "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/novelfull-release.json",
+      "versionSource": 1,
+      "baseDownloads": 0
+    },
+    {
+      "server": "fw",
+      "type": "en",
+      "support": [
+        "novel"
+      ],
+      "tabs": [
+        {
+          "title": "الأكثر شعبية",
+          "query": "x-popular"
+        },
+        {
+          "title": "أحدث التحديثات",
+          "query": "x-latest"
+        },
+        {
+          "title": "أحدث الروايات",
+          "query": "x-new"
+        },
+        {
+          "title": "الروايات المكتملة",
+          "query": "x-completed"
+        }
+      ],
+      "referer": "https://freewebnovel.com/",
+      "isWebsiteProtected": true,
+      "isActive": false,
+      "versionCode": 12,
+      "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/freewebnovel-release.json",
+      "versionSource": 1,
+      "baseDownloads": 0
+    },
+    {
+      "server": "lw",
+      "type": "en",
+      "support": [
+        "novel"
+      ],
+      "tabs": [
+        {
+          "title": "الأكثر شعبية",
+          "query": "x-popular"
+        },
+        {
+          "title": "آخر التحديثات",
+          "query": "x-latest"
+        },
+        {
+          "title": "أحدث الروايات",
+          "query": "x-new"
+        },
+        {
+          "title": "الأعلى تقييماً",
+          "query": "x-rating"
+        }
+      ],
+      "referer": "https://lightnovelworld.net/",
+      "isWebsiteProtected": true,
+      "isActive": false,
+      "versionCode": 12,
+      "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/lightnovelworld-release.json",
+      "versionSource": 1,
+      "baseDownloads": 0
+    },
+    {
+      "server": "mv",
+      "type": "en",
+      "support": [
+        "novel"
+      ],
+      "tabs": [
+        {
+          "title": "الأكثر شعبية",
+          "query": "x-popular"
+        },
+        {
+          "title": "أحدث التحديثات",
+          "query": "x-latest"
+        },
+        {
+          "title": "التصنيف اليومي",
+          "query": "x-daily"
+        },
+        {
+          "title": "الروايات المكتملة",
+          "query": "x-completed"
+        }
+      ],
+      "referer": "https://mtl-novel.com/",
+      "isWebsiteProtected": false,
+      "isActive": false,
+      "versionCode": 12,
+      "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mtl-novel-release.json",
+      "versionSource": 1,
+      "baseDownloads": 0
+    },
+    {
+      "server": "ww",
+      "type": "en",
+      "support": [
+        "novel"
+      ],
+      "tabs": [
+        {
+          "title": "الأعلى تقييماً",
+          "query": "x-popular"
+        },
+        {
+          "title": "آخر التحديثات",
+          "query": "x-latest"
+        },
+        {
+          "title": "الأكثر فصولاً",
+          "query": "x-chapters"
+        },
+        {
+          "title": "أحدث الروايات",
+          "query": "x-new"
+        }
+      ],
+      "referer": "https://wuxiaworld.site/",
+      "isWebsiteProtected": true,
+      "isActive": false,
+      "versionCode": 12,
+      "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/wuxiaworld-release.json",
       "versionSource": 1,
       "baseDownloads": 0
     }
