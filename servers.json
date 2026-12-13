@@ -922,7 +922,7 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/teamx-release.json",
-      "versionSource": 7,
+      "versionSource": 8,
       "baseDownloads": 7428
     },
     {
@@ -1674,11 +1674,11 @@
           "query": "x-completed"
         }
       ],
-      "referer": "https://comix.to/",
+      "referer": "https://comix.li/",
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/comix-release.json",
-      "versionSource": 6,
+      "versionSource": 7,
       "baseDownloads": 2466
     },
     {
@@ -1903,7 +1903,7 @@
       "isActive": false,
       "versionCode": 12,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/galaxynovels-release.json",
-      "versionSource": 1,
+      "versionSource": 2,
       "baseDownloads": 2
     },
     {
