@@ -1827,7 +1827,7 @@
       "isActive": false,
       "versionCode": 12,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/kolnovel-release.json",
-      "versionSource": 4,
+      "versionSource": 8,
       "baseDownloads": 3
     },
     {
@@ -1854,8 +1854,8 @@
           "query": "x-views"
         },
         {
-          "title": "روايات كورية",
-          "query": "x-korean"
+          "title": "أحدث الروايات",
+          "query": "x-new"
         },
         {
           "title": "روايات مكتملة",
@@ -1867,7 +1867,7 @@
       "isActive": false,
       "versionCode": 12,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/cenele-release.json",
-      "versionSource": 3,
+      "versionSource": 5,
       "baseDownloads": 2
     },
     {
@@ -1903,7 +1903,7 @@
       "isActive": false,
       "versionCode": 12,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/galaxynovels-release.json",
-      "versionSource": 2,
+      "versionSource": 3,
       "baseDownloads": 2
     },
     {
@@ -1939,7 +1939,7 @@
       "isActive": false,
       "versionCode": 12,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/sunovels-release.json",
-      "versionSource": 2,
+      "versionSource": 3,
       "baseDownloads": 2
     },
     {
@@ -1983,7 +1983,7 @@
       "isActive": false,
       "versionCode": 12,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/realmnovel-release.json",
-      "versionSource": 3,
+      "versionSource": 4,
       "baseDownloads": 10
     },
     {
@@ -2019,7 +2019,7 @@
       "isActive": false,
       "versionCode": 12,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/arno-release.json",
-      "versionSource": 2,
+      "versionSource": 3,
       "baseDownloads": 1
     },
     {
@@ -2059,7 +2059,7 @@
       "isActive": false,
       "versionCode": 12,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/seanovel-release.json",
-      "versionSource": 1,
+      "versionSource": 3,
       "baseDownloads": 0
     },
     {
@@ -2083,7 +2083,7 @@
       "isActive": false,
       "versionCode": 12,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mknov-release.json",
-      "versionSource": 1,
+      "versionSource": 2,
       "baseDownloads": 0
     },
     {
@@ -2111,7 +2111,7 @@
       "isActive": false,
       "versionCode": 12,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/rewayatclub-release.json",
-      "versionSource": 1,
+      "versionSource": 2,
       "baseDownloads": 0
     },
     {
