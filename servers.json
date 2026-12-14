@@ -75,11 +75,11 @@
           "query": "alphabet"
         }
       ],
-      "referer": "https://mangalik.net/",
+      "referer": "https://mangaleknet.com/",
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangalek-release.json",
-      "versionSource": 5,
+      "versionSource": 6,
       "baseDownloads": 9369
     },
     {
