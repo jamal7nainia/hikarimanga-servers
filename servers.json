@@ -114,7 +114,7 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangalink-release.json",
-      "versionSource": 4,
+      "versionSource": 5,
       "baseDownloads": 9817
     },
     {
@@ -145,11 +145,11 @@
           "query": "alphabet"
         }
       ],
-      "referer": "https://manga-lionz.org/",
+      "referer": "https://lionzmanga.com/",
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangalionz-release.json",
-      "versionSource": 4,
+      "versionSource": 5,
       "baseDownloads": 9350
     },
     {
@@ -184,7 +184,7 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangaspark-release.json",
-      "versionSource": 5,
+      "versionSource": 6,
       "baseDownloads": 7650
     },
     {
@@ -2526,12 +2526,12 @@
       ],
       "tabs": [
         {
-          "title": "الأكثر شعبية",
-          "query": "trending"
-        },
-        {
           "title": "أحدث الفصول",
           "query": "latest"
+        },
+        {
+          "title": "الأكثر شعبية",
+          "query": "trending"
         },
         {
           "title": "الأعلى تقييماً",
