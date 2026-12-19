@@ -194,13 +194,6 @@
     },
     {
       "server": "mm",
-      "nativeBridge": {
-        "get": true,
-        "post": true,
-        "extraOrigins": [
-          "https://appswat.com"
-        ]
-      },
       "type": "ar",
       "support": [
         "manga"
@@ -457,13 +450,6 @@
     },
     {
       "server": "mt",
-      "nativeBridge": {
-        "post": true,
-        "overlay": true,
-        "extraOrigins": [
-          "https://api.mangatek.com"
-        ]
-      },
       "type": "ar",
       "support": [
         "manga"
@@ -496,13 +482,6 @@
     },
     {
       "server": "sd",
-      "nativeBridge": {
-        "post": true,
-        "overlay": true,
-        "extraOrigins": [
-          "https://api.mangasid.com"
-        ]
-      },
       "type": "ar",
       "support": [
         "manga"
@@ -1391,10 +1370,6 @@
     },
     {
       "server": "pc",
-      "nativeBridge": {
-        "get": true,
-        "post": true
-      },
       "type": "ar",
       "support": [
         "manga"
@@ -1462,13 +1437,6 @@
     },
     {
       "server": "bl",
-      "nativeBridge": {
-        "get": true,
-        "post": true,
-        "extraOrigins": [
-          "https://mangaball.net"
-        ]
-      },
       "type": "en",
       "support": [
         "manga"
@@ -1759,9 +1727,6 @@
     },
     {
       "server": "rk",
-      "nativeBridge": {
-        "get": true
-      },
       "type": "en",
       "support": [
         "manga"
@@ -1795,9 +1760,6 @@
     },
     {
       "server": "ht",
-      "nativeBridge": {
-        "get": true
-      },
       "type": "en",
       "support": [
         "manga"
@@ -1826,9 +1788,6 @@
     },
     {
       "server": "ky",
-      "nativeBridge": {
-        "get": true
-      },
       "type": "en",
       "support": [
         "manga"
@@ -1861,9 +1820,6 @@
     },
     {
       "server": "wc",
-      "nativeBridge": {
-        "get": true
-      },
       "type": "en",
       "support": [
         "manga"
