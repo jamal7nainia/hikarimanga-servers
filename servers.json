@@ -16,7 +16,8 @@
       "server": "ms",
       "type": "ar",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -52,7 +53,8 @@
       "server": "ml",
       "type": "ar",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -124,7 +126,8 @@
       "server": "lz",
       "type": "ar",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -160,7 +163,8 @@
       "server": "sp",
       "type": "ar",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -196,7 +200,7 @@
       "server": "mm",
       "type": "ar",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -228,7 +232,8 @@
       "server": "ti",
       "type": "ar",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -264,7 +269,8 @@
       "server": "mb",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -332,7 +338,7 @@
       "server": "az",
       "type": "ar",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -360,7 +366,8 @@
       "server": "dm",
       "type": "ar",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -416,7 +423,8 @@
       "server": "rm",
       "type": "ar",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -452,7 +460,8 @@
       "server": "mt",
       "type": "ar",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -484,7 +493,8 @@
       "server": "sd",
       "type": "ar",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -516,7 +526,8 @@
       "server": "md",
       "type": "ar",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -548,7 +559,8 @@
       "server": "km",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -576,7 +588,8 @@
       "server": "ma",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -608,7 +621,8 @@
       "server": "dx",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -640,7 +654,8 @@
       "server": "mf",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -672,7 +687,8 @@
       "server": "me",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -703,7 +719,8 @@
       "server": "mg",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -793,7 +810,8 @@
       "server": "mn",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -825,7 +843,7 @@
       "server": "ls",
       "type": "ar",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -888,7 +906,7 @@
       "server": "dl",
       "type": "ar",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -921,7 +939,7 @@
       "server": "tx",
       "type": "ar",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1012,7 +1030,8 @@
       "server": "hz",
       "type": "ar",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1052,7 +1071,8 @@
       "server": "kw",
       "type": "ar",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1084,7 +1104,7 @@
       "server": "vs",
       "type": "en",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1112,7 +1132,7 @@
       "server": "tt",
       "type": "en",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1140,7 +1160,8 @@
       "server": "ez",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1176,7 +1197,8 @@
       "server": "kc",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1204,7 +1226,8 @@
       "server": "qm",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1236,7 +1259,8 @@
       "server": "mr",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1276,7 +1300,7 @@
       "server": "vm",
       "type": "en",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1308,7 +1332,8 @@
       "server": "kl",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1340,7 +1365,8 @@
       "server": "kt",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1407,7 +1433,8 @@
       "server": "ss",
       "type": "ar",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1439,7 +1466,8 @@
       "server": "bl",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1472,7 +1500,8 @@
       "server": "fi",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1505,7 +1534,7 @@
       "server": "ts",
       "type": "en",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1538,7 +1567,7 @@
       "server": "as",
       "type": "en",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1571,7 +1600,7 @@
       "server": "mu",
       "type": "en",
       "support": [
-        "manga"
+       "manhwa"
       ],
       "tabs": [
         {
@@ -1632,7 +1661,7 @@
       "server": "ks",
       "type": "en",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1661,7 +1690,7 @@
       "server": "at",
       "type": "en",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1697,7 +1726,8 @@
       "server": "cx",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1729,7 +1759,7 @@
       "server": "rk",
       "type": "en",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1762,7 +1792,7 @@
       "server": "ht",
       "type": "en",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1790,7 +1820,7 @@
       "server": "ky",
       "type": "en",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -1822,7 +1852,8 @@
       "server": "wc",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -2203,7 +2234,8 @@
       "server": "ki",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -2231,7 +2263,7 @@
       "server": "lg",
       "type": "en",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -2263,7 +2295,7 @@
       "server": "au",
       "type": "en",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -2291,7 +2323,8 @@
       "server": "bt",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -2324,7 +2357,7 @@
       "server": "ds",
       "type": "en",
       "support": [
-        "manga"
+        "manhwa"
       ],
       "tabs": [
         {
@@ -2361,7 +2394,8 @@
       "server": "dt",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
@@ -2592,7 +2626,8 @@
       "server": "mi",
       "type": "en",
       "support": [
-        "manga"
+        "manga",
+        "manhwa"
       ],
       "tabs": [
         {
