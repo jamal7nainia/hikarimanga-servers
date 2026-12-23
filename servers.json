@@ -485,7 +485,7 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangatek-release.json",
-      "versionSource": 13,
+      "versionSource": 14,
       "baseDownloads": 8273,
       "genresSupport": true
     },
@@ -518,7 +518,7 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangasid-release.json",
-      "versionSource": 10,
+      "versionSource": 11,
       "baseDownloads": 7731,
       "genresSupport": true
     },
@@ -646,7 +646,7 @@
       "isWebsiteProtected": false,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangadex-release.json",
-      "versionSource": 4,
+      "versionSource": 5,
       "baseDownloads": 8056,
       "genresSupport": true
     },
@@ -1456,10 +1456,10 @@
       ],
       "referer": "https://stellarsaber.pro/",
       "isWebsiteProtected": true,
-      "isActive": false,
+      "isActive": true,
       "versionCode": 6,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/stellarsaber-release.json",
-      "versionSource": 5,
+      "versionSource": 6,
       "baseDownloads": 3808
     },
     {
@@ -1527,7 +1527,7 @@
       "genresSupport": true,
       "versionCode": 6,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangafire-release.json",
-      "versionSource": 2,
+      "versionSource": 3,
       "baseDownloads": 5741
     },
     {
@@ -2553,7 +2553,7 @@
       "genresSupport": true,
       "versionCode": 12,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/lightnovelworld-release.json",
-      "versionSource": 1,
+      "versionSource": 2,
       "baseDownloads": 0
     },
     {
