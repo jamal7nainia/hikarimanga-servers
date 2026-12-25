@@ -1457,9 +1457,8 @@
       "referer": "https://stellarsaber.pro/",
       "isWebsiteProtected": true,
       "isActive": true,
-      "versionCode": 6,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/stellarsaber-release.json",
-      "versionSource": 6,
+      "versionSource": 5,
       "baseDownloads": 3808
     },
     {
