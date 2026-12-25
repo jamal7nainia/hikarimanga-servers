@@ -2651,6 +2651,39 @@
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangakio-release.json",
       "versionSource": 1,
       "baseDownloads": 7
+    },
+    {
+      "server": "wl",
+      "type": "en",
+      "support": [
+        "novel" 
+      ],
+      "tabs": [
+        {
+          "title": "الأكثر شعبية",
+          "query": "x-popular"
+        },
+        {
+          "title": "آخر التحديثات",
+          "query": "x-latest"
+        },
+        {
+          "title": "أحدث الروايات",
+          "query": "x-new"
+        },
+        {
+          "title": "الأكثر مشاهدة",
+          "query": "x-views"
+        }
+      ],
+      "referer": "https://wtr-lab.com/en",
+      "isWebsiteProtected": false,
+      "isActive": false,
+      "versionCode": 12,
+      "genresSupport": true,
+      "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/wtrlab-release.json",
+      "versionSource": 1,
+      "baseDownloads": 0
     }
   ]
 }
