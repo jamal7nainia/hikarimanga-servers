@@ -485,7 +485,7 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangatek-release.json",
-      "versionSource": 14,
+      "versionSource": 15,
       "baseDownloads": 8273,
       "genresSupport": true
     },
@@ -518,7 +518,7 @@
       "isWebsiteProtected": true,
       "isActive": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangasid-release.json",
-      "versionSource": 11,
+      "versionSource": 12,
       "baseDownloads": 7731,
       "genresSupport": true
     },
