@@ -2519,7 +2519,7 @@
       "genresSupport": true,
       "versionCode": 12,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/freewebnovel-release.json",
-      "versionSource": 1,
+      "versionSource": 2,
       "baseDownloads": 0
     },
     {
@@ -2681,6 +2681,40 @@
       "versionCode": 12,
       "genresSupport": true,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/wtrlab-release.json",
+      "versionSource": 2,
+      "baseDownloads": 0
+    },
+    {
+      "server": "dc",
+      "type": "ar",
+      "support": [
+        "manga",
+        "manhwa"
+      ],
+      "tabs": [
+        {
+          "title": "الإصدارات الرائجة",
+          "query": "x-popular"
+        },
+        {
+          "title": "آخر التحديثات",
+          "query": "x-latest"
+        },
+        {
+          "title": "الأعمال الجديدة",
+          "query": "x-new"
+        },
+        {
+          "title": "الأعمال الأقدم",
+          "query": "x-oldest"
+        }
+      ],
+      "referer": "https://daoscans.com/",
+      "isWebsiteProtected": false,
+      "isActive": false,
+      "genresSupport": true,
+      "versionCode": 12,
+      "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/daoscans-release.json",
       "versionSource": 1,
       "baseDownloads": 0
     }
