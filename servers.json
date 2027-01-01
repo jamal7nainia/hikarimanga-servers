@@ -2818,9 +2818,9 @@
       "isPagesProtected": false,
       "isActive": false,
       "genresSupport": true,
-      "versionCode": 13,
+      "versionCode": 12,
       "fileLink": "https://github.com/jamal7nainia/Hikari-Manga-Extensions/releases/download/hikarimanga_extension/mangapill-release.json",
-      "versionSource": 1,
+      "versionSource": 2,
       "baseDownloads": 0
     }
   ]
